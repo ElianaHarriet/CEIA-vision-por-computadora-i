@@ -8,6 +8,12 @@ Repositorio inicial para el curso/actividad de Visión por Computadora I (CEIA).
 
 Este repositorio incluye materiales y ejercicios del curso de Visión por Computadora I.
 
+### Submódulos
+
+Este repositorio incluye el siguiente submódulo:
+
+- [`vision_computadora_I`](vision_computadora_I) — origen: https://github.com/FIUBA-Posgrado-Inteligencia-Artificial/vision_computadora_I.git
+
 ## Licencia
 
 Este proyecto está licenciado bajo Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License.
