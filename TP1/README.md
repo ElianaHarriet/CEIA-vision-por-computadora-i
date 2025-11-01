@@ -19,3 +19,18 @@ Imágenes: `img1_tp.png` y `img2_tp.png`
 
 - Enlace al material del TP: [TP1_material](TP1_material)
 - Diapositivas Clase 2: `../vision_computadora_I/Diapositivas/Clase2.pdf`
+
+### Crear el enlace simbólico (symlink)
+
+Si no está hecho el enlace simbólico `TP1_material`, se puede crear con el siguiente comando desde la carpeta `TP1`:
+
+```bash
+ln -s ../vision_computadora_I/Material_TPs/TP1 TP1_material
+```
+
+O desde la raíz del repositorio:
+
+```bash
+cd TP1
+ln -s ../vision_computadora_I/Material_TPs/TP1 TP1_material
+```
