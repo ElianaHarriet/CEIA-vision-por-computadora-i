@@ -1,0 +1,20 @@
+[project]
+name = "ceia-vision-por-computadora-i"
+version = "0.1.0"
+description = "Repositorio del curso Visión por Computadora I (CEIA)"
+readme = "README.md"
+requires-python = ">=3.10"
+
+# Dependencias principales para ejecutar notebooks del curso
+dependencies = [
+    "numpy>=1.24",
+    "opencv-python>=4.8",
+    "matplotlib>=3.7",
+]
+
+[project.optional-dependencies]
+# Grupo de dependencias de desarrollo (instalar con: uv sync --extra dev)
+dev = [
+    "jupyter>=1.0.0",
+    "ipykernel>=6.29.0",
+]
