@@ -1,36 +1,23 @@
-# TP1 - Visión por Computadora I
 
-## Consigna
+# TP2 - CLASE 3
 
-### Parte 1: Algoritmo White Patch
-Imágenes disponibles en: `TP1_material/white_patch/`
+## Objetivo
 
-1. Implementar el algoritmo White Patch para librarnos de las diferencias de color de iluminación.
-2. Mostrar los resultados obtenidos y analizar las posibles fallas (si es que las hay) en el caso de White patch.
+Implementar un detector de máximo enfoque sobre un video aplicando técnicas de análisis espectral similar al que utilizan las cámaras digitales modernas. El video a procesar será: `focus_video.mov`.
 
-### Parte 2: Histogramas
-Imágenes: `img1_tp.png` y `img2_tp.png`
+## 1. Se debe implementar un algoritmo que, dada una imagen o región, calcule la métrica propuesta en el paper "Image Sharpness Measure for Blurred Images in Frequency Domain" y realizar tres experimentos:
 
-1. Leer las imágenes con OpenCV en escala de grises y visualizarlas.
-2. Elegir el número de bins conveniente y graficar su histograma, comparar los histogramas entre sí.
-3. Explicar lo que se observa. Si tuviera que entrenar un modelo de clasificación/detección de imágenes, ¿considera que puede ser de utilidad tomar como 'features' a los histogramas?
+1. Medición sobre todo el frame.
+2. Medición sobre una ROI ubicada en el centro del frame. Área de la ROI = 5 o 10% del área total del frame.
+3. (Opcional) Medición sobre una matriz de enfoque compuesta por un arreglo de NxM elementos rectangulares equiespaciados. N y M son valores arbitrarios, probar con varios valores 3x3, 7x5, etc. (al menos 3)
 
-## Material de Referencia
+Para cada experimento se debe presentar:
+- Una curva o varias curvas que muestren la evolución de la métrica frame a frame donde se vea claramente cuando el algoritmo detectó el punto de máximo enfoque.
 
-- Enlace al material del TP: [TP1_material](TP1_material)
-- Diapositivas Clase 2: `../vision_computadora_I/Diapositivas/Clase2.pdf`
+## 2. Cambiar la métrica de enfoque eligiendo uno de los algoritmos explicados en el apéndice de: Analysis of focus measure operators in shape from focus.
 
-### Crear el enlace simbólico (symlink)
+El algoritmo de detección a implementar debe detectar y devolver los puntos de máximo enfoque de manera automática.
 
-Si no está hecho el enlace simbólico `TP1_material`, se puede crear con el siguiente comando desde la carpeta `TP1`:
+## Puntos extra
 
-```bash
-ln -s ../vision_computadora_I/Material_TPs/TP1 TP1_material
-```
-
-O desde la raíz del repositorio:
-
-```bash
-cd TP1
-ln -s ../vision_computadora_I/Material_TPs/TP1 TP1_material
-```
+Aplicar unsharp masking para expandir la zona de enfoque y recalcular la métrica.
